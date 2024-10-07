@@ -15,6 +15,7 @@ This is a list of prior and scheduled meetings for the Zenith group:
 
 ### To-Do
 * Interface storyboarding
+* Abdulrahman to upload xx.07.xx user stories as repository issues
 * Commenting on user stories (denoting size in story points, risk-level, deadline, etc.)
 
 ### Roadblocks
