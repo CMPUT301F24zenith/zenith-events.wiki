@@ -1,3 +1,7 @@
 This is a list of prior and scheduled meetings for the Zenith group:
 
-[Sunday, Oct. 06, 2024 07:30PM ‐ Meeting](https://github.com/CMPUT301F24zenith/zenith-events/wiki/Oct.-06,-2024-07:30PM-%E2%80%90-Meeting)
+# Sunday, October 6th - 7:30 p.m.
+Attendees: Aoun, Muaadh, Soban, Seif, Hassan
+* What they did since the last meeting
+* What they plan to do before the next meeting
+* What's blocking them (what's preventing them from completing what they're doing)
