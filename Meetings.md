@@ -14,5 +14,8 @@ This is a list of prior and scheduled meetings for the Zenith group:
 * Uploaded user stories as repository issues 
 
 ### To-Do
+* Interface storyboarding
+* Commenting on user stories (denoting size in story points, risk-level, deadline, etc.)
 
 ### Roadblocks
+N/A
