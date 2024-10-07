@@ -1,1 +1,9 @@
+# User
 # Entrant
+# Organizer
+# Administrator
+# Event
+# EventArrayAdapter
+# Model
+# View
+# Controller
