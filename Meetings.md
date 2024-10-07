@@ -20,3 +20,5 @@ This is a list of prior and scheduled meetings for the Zenith group:
 
 ### Roadblocks
 N/A
+
+# Tuesday, October 8th - Lab
