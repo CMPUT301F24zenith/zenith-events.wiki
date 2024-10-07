@@ -9,6 +9,10 @@ This is a list of prior and scheduled meetings for the Zenith group:
 * Seif
 
 ### Accomplishments
+* Set up the repository wiki
+* Created CRC cards to map layout of project and uploaded to wiki
+* Uploaded user stories as repository issues 
 
-* What they plan to do before the next meeting
-* What's blocking them (what's preventing them from completing what they're doing)
+### To-Do
+
+### Roadblocks
