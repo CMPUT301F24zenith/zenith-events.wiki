@@ -1,1 +1,1 @@
-This is a list of prior and scheduled meetings for the Zenith group:
+Welcome to the zenith-events wiki!
