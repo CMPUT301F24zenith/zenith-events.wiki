@@ -1,5 +1,5 @@
 # User
-![user crc card](doc/images/crc_cards/user.png)
+![user crc card](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/doc/images/crc_cards/user.png)
 # Entrant
 # Organizer
 # Administrator
