@@ -22,3 +22,13 @@ This is a list of prior and scheduled meetings for the Zenith group:
 N/A
 
 # Tuesday, October 8th - Lab
+### Attendees
+* Aoun
+* Muaadh
+* Soban
+* Hassan
+* Seif
+* Abdulrahman
+
+### Accomplishments
+* Abdulrahman uploaded xx.07.xx user stories as repository issues
