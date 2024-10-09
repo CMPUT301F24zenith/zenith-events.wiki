@@ -10,6 +10,7 @@
 ![event crc card](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/doc/images/crc_cards/event.png)
 # EventArrayAdapter
 ![eventArrayAdapter crc card](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/doc/images/crc_cards/eventArrayAdapter.png)
+# Facility
 # Model
 ![model crc card](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/doc/images/crc_cards/model.png)
 # View
