@@ -33,6 +33,10 @@ N/A
 ### Accomplishments
 * Abdulrahman uploaded xx.07.xx user stories as repository issues
 
+### To-Do
+* Interface mock-ups and storyboarding
+* Commenting on user stories (denoting size in story points, risk-level, deadline, etc.)
+
 ### Roadblocks
 N/A
 
