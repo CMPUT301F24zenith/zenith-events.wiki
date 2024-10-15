@@ -32,3 +32,24 @@ N/A
 
 ### Accomplishments
 * Abdulrahman uploaded xx.07.xx user stories as repository issues
+
+### Roadblocks
+N/A
+
+# Monday, October 14th - 7:00 p.m.
+### Attendees
+* Aoun
+* Muaadh
+* Soban
+* Hassan
+* Seif
+* Abdulrahman
+
+### Accomplishments
+* Seif completed the CRC cards with the guidance of the team
+* Aoun, Muaadh, and Soban completed documenting the user stories' risk level and story points, as well as tentative deadlines
+* Aoun, Muaadh, and Soban completed UI for sign-up, login, and profile pages
+* Hassan, Abdulrahman, and Seif completed UI for each of the roles
+
+### Roadblocks
+* Meetings are too long. Better alternative would be more frequent and shorter meetings.
