@@ -50,6 +50,7 @@ N/A
 * Aoun, Muaadh, and Soban completed documenting the user stories' risk level and story points, as well as tentative deadlines
 * Aoun, Muaadh, and Soban completed UI for sign-up, login, and profile pages
 * Hassan, Abdulrahman, and Seif completed UI for each of the roles
+* Aoun uploaded UI interface to repository wiki
 * Conceptual planning for the application is complete
 
 ### Roadblocks
