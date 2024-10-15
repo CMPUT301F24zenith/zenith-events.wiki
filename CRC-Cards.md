@@ -17,3 +17,5 @@
 ![view crc card](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/doc/images/crc_cards/view.png)
 # Controller
 ![controller crc card](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/doc/images/crc_cards/controller.png)
+# Facility
+![facility crc card](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/doc/images/crc_cards/facility.png)
