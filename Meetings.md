@@ -168,7 +168,7 @@ N/A
 * hassan had trouble with the images
 * aoun had trouble with QR hashing and muaadh encountered trouble with storing images in databases
 
-# Thursday, November 7th - 11:00 p.m.
+# Friday, November 8th - 1:00 p.m.
 ### Attendees
 * Soban
 * Aoun
@@ -180,9 +180,10 @@ N/A
 ### Accomplishments
 * Abdulrehman worked on Testing
 * Soban worked on Testing, and finishing facility (create, view)
-* Aoun finished up qr code, backend, fixing errors with hassan such as events and facilties
+* Aoun finished up qr code, backend, fixing errors with hassan such as events and facilties, implementing more intuitive UI
 * Hassan worked on event, array adapters, backend
 * Muaadh worked on user, profile
+* Muaadh encountered a bug in view profile where user’s data were not stored correctly and was able to fix the bug
 * Seif worked on UML 
 
 ### To-Do
@@ -194,8 +195,8 @@ N/A
 ### Roadblocks
 * Soban had a massive problem where he did not commit his code often so his code got messed up when he pulled.
 * Seif had trouble with the UML arrows
-* aoun had some trouble finishing qr code hash
+* aoun had to fix a gradle dependency issue which plagued the app
 * hassan had problem storing images, so used bitmaps
 * muaadh had some trouble with some hashing and images as well
-* abdulrehman had some trouble with coming up with 
+* abdulrehman had some trouble with coming up with unit tests
 
