@@ -2,3 +2,6 @@ Visit the Figma link [here](https://www.figma.com/design/dsCgRRNRZtI6w3ckSrFOgq/
 
 # Entrant Storyboard
 ![EntrantStoryboard](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/ui/ui3/EntrantStoryboard.png) 
+
+# Organizer Storyboard
+![OrganizerStoryboard](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/ui/ui3/OrganizerStoryboard.png)
