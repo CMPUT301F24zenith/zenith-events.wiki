@@ -83,7 +83,7 @@ N/A
 ### Roadblocks
 * since its a big project, some struggles on how to approach this project
 
-# Friday, October 25th - 7 p.m.
+# Friday, October 25th - 7:00 p.m.
 ### Attendees
 * Soban
 * Aoun
@@ -110,7 +110,7 @@ N/A
 * some constraint layout issues by soban
 * some issues with code conflict between hassan and aoun
 
-# Friday, November 1st - 7 p.m.
+# Friday, November 1st - 7:00 p.m.
 ### Attendees
 * Soban
 * Aoun
@@ -137,7 +137,7 @@ N/A
 ### Roadblocks
 * Nothing major, apart from merge conflicts stress and other minor stuff, only major thing was muaadh had a problem storing images in firebase
 
-# Sunday, November 3rd - 2 p.m.
+# Tuesday, November 5th - Lab
 ### Attendees
 * Soban
 * Aoun
