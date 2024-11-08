@@ -1,1 +1,1 @@
-![UML image](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/doc/images/uml/uml_events.png)
+![UML image](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/uml/uml_events.png)
