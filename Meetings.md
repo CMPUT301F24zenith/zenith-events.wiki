@@ -59,3 +59,143 @@ N/A
 
 ### Roadblocks
 * Meetings are too long. Better alternative would be more frequent and shorter meetings.
+
+
+# Thursday, October 24th - 9:00 p.m.
+### Attendees
+* Soban
+* Aoun
+* Hassan
+* Muaadh
+* Seif
+* Abdulrehman
+
+### Accomplishments
+* brainstormed how to tackle this project
+* started UML, to get an initial idea of this project
+
+
+### To-Do
+* specifc type of tasks to be assigned/started by assigned people
+* think about what to do with the rest of UML
+* array adapters, main page layout
+
+### Roadblocks
+* since its a big project, some struggles on how to approach this project
+
+# Friday, October 25th - 7 p.m.
+### Attendees
+* Soban
+* Aoun
+* Hassan
+* Muaadh
+* Seif
+* Abdulrehman
+
+### Accomplishments
+* abdulrehman and seif worked on arrayadapter
+* soban worked on creating a homepage with multiple buttons like login and signin
+* hassan and aoun worked on entrants
+* muaadh worked on some of these functionalities
+
+### To-Do
+* aoun will have to do qr code
+* soban will do facilities
+* muaadh will work on profiles
+* abdulrehman and seif will have to finish adapters
+* hassan will have to start users
+
+### Roadblocks
+* array adapters took some time to complete 
+* some constraint layout issues by soban
+* some issues with code conflict between hassan and aoun
+
+# Friday, November 1st - 7 p.m.
+### Attendees
+* Soban
+* Aoun
+* Hassan
+* Muaadh
+* Seif
+* Abdulrehman
+
+### Accomplishments
+
+* aoun was doing qr code
+* soban started facilties
+* muaadh was working on profiles
+* abdulrehman and seif finished adapters
+* hassan made progress in events and waitlist xml
+
+### To-Do
+* Seif will be incharge of UML once codebase nears completion
+* Abdulrehman and Soban should discuss testing later on, along with them doing their own tasks such as facilities
+* Aoun had been assigned qr code and will continue to work on it
+* hassan had been assigned creating events and will continue to work on it
+* muaadh had been assigned profiles section and will continue to work on it
+
+### Roadblocks
+* Nothing major, apart from merge conflicts stress and other minor stuff, only major thing was muaadh had a problem storing images in firebase
+
+# Sunday, November 3rd - 2 p.m.
+### Attendees
+* Soban
+* Aoun
+* Hassan
+* Muaadh
+* Seif
+* Abdulrehman
+
+### Accomplishments
+* Abdulrehman worked on user
+* Soban made progress on facility 
+* Seif started in UML
+* Muaadh finished up home page amongst others
+* Hassan worked on creating events
+* Aoun worked on qr code
+
+### To-Do
+* Seif needs to complete UML
+* Abdulrehman needs to start testing
+* Muaadh needs to start working on events now
+* Soban needs to finish facility and move on to testing
+* hassan needs to conitinue events and him and aoun need to work on interactiveness
+
+### Roadblocks
+* Soban had some trouble with the different facility requirements
+* Seif needs some help with the UML
+* Abdulrehman didnt understant some of the user stuff he neeeded to do
+* hassan had trouble with the images
+* aoun had trouble with QR hashing and muaadh encountered trouble with storing images in databases
+
+# Thursday, November 7th - 11:00 p.m.
+### Attendees
+* Soban
+* Aoun
+* Hassan
+* Muaadh
+* Seif
+* Abdulrehman
+
+### Accomplishments
+* Abdulrehman worked on Testing
+* Soban worked on Testing, and finishing facility (create, view)
+* Aoun finished up qr code, backend, fixing errors with hassan such as events and facilties
+* Hassan worked on event, array adapters, backend
+* Muaadh worked on user, profile
+* Seif worked on UML 
+
+### To-Do
+* Testing needs to be completed by soban and abdulrehman
+* UML needs to be finished by Seif
+* Muaadh, Hassan, Muaadh need to finish checking all the implementation is correct/error-free
+* finalize the project since due the next day
+
+### Roadblocks
+* Soban had a massive problem where he did not commit his code often so his code got messed up when he pulled.
+* Seif had trouble with the UML arrows
+* aoun had some trouble finishing qr code hash
+* hassan had problem storing images, so used bitmaps
+* muaadh had some trouble with some hashing and images as well
+* abdulrehman had some trouble with coming up with 
+
