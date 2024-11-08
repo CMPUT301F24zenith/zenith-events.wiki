@@ -5,3 +5,9 @@ Visit the Figma link [here](https://www.figma.com/design/dsCgRRNRZtI6w3ckSrFOgq/
 
 # Organizer Storyboard
 ![OrganizerStoryboard](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/ui/ui3/OrganizerStoryboard.png)
+
+# Admin Storyboard
+![AdminStoryboard](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/ui/ui3/adminStoryboard.png)
+
+# Full UI Mockups/Storyboard
+![FullUI](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/ui/ui3/fullUi.png)
