@@ -200,3 +200,35 @@ N/A
 * muaadh had some trouble with some hashing and images as well
 * abdulrehman had some trouble with coming up with unit tests
 
+
+# Thursday, November 18th - 5:10 p.m.
+### Attendees
+* Soban
+* Aoun
+* Hassan
+* Muaadh
+* Abdulrehman
+
+### Accomplishments
+* Abdulrehman worked on notifications
+* Soban worked on admin deleting stuff
+* Aoun worked on geolocation
+* Hassan worked on pooling users
+* Muaadh worked on images
+
+
+### To-Do
+* Soban will do some notifs and a bit more admin
+* Seif will do admin as well as muaadh
+* Hassan wil finish pooling 
+* Aoun will finish geolocation
+*Abdulrehman will finish notifications
+
+### Roadblocks
+* Soban had a problem where he mixed up which file to code
+* Seif could not attend the meeting due to work conficts
+* Aoun had some trouble with storing user coordinates in Firebase
+* Hassan had problems with interpreting draw selection feature
+* Muaadh had some trouble with image and QR code deleting
+* abdulrehman had some trouble with notifications
+
