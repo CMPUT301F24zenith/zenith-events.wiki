@@ -1,1 +1,1 @@
-![ui part 4](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/ui/ui4/Group%208.png)
+![ui part 4](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/ui/ui4/Group%209.png)
