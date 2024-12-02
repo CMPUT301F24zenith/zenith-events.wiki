@@ -350,4 +350,45 @@ N/A
 * Muaadh was unable to remove images completely
 
 
+# Monday, December 2 - 2:00 p.m.
+### Attendees
+* Aoun
+* Muaadh
+* Soban
+* Hassan
+* Seif
+* Abdulrehman
+
+### Accomplishments
+* Almost all of user stories. Below are specific user stories people finished
+* Soban, Hasan, Muaadh. Worked on finishing notifications
+* 02.07.02-organizer wants to send notification to selected entrants
+* 02.07.03-organizer wants to send notification to cancelled entrants
+* 01.04.01-entrants wants a notification for when they are selected
+* 01.04.02-entrants wants a notification for when they are not selected
+* 02.05.01-organizer wants to send a notification to chosen entrants to sign up for event
+* 02.07.01-organizer wants to send notification to selected entrants
+* 01.04.03-entrant wants to opt out of receiving notification from organizers and admins
+
+* Aoun:
+* finalized javadocs
+
+* Seif
+* finalized on UML and figma
+
+* Abdulrehman
+* finalized figma and testing
+
+
+### To-Do
+* nothing, project due at this time
+
+### Roadblocks
+* Soban, when deleting events, wasnt making sure before that the users were first removed from the event lists
+* Hassan had a minor problem with pooling entrants
+* Aoun had trouble with geolocation, which prevented him finished it completely
+* Abdulrehman and seif couldnt get the notifications sent to other devices
+* muaadh was unable to remove images completely
+
+ 
 
