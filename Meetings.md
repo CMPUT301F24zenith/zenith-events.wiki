@@ -201,7 +201,7 @@ N/A
 * abdulrehman had some trouble with coming up with unit tests
 
 
-# Thursday, November 18th - 5:10 p.m.
+# Sunday, November 17th - 5:10 p.m.
 ### Attendees
 * Soban
 * Aoun
@@ -232,7 +232,14 @@ N/A
 * Muaadh had some trouble with image and QR code deleting
 * abdulrehman had some trouble with notifications
 
-Sunday Nov 17 5pm
+
+# Tuesday, November 18th - 5:10 p.m.
+### Attendees
+* Soban
+* Aoun
+* Hassan
+* Muaadh
+* Abdulrehman
 
 Attendees:
 Soban
@@ -245,41 +252,41 @@ Aoun
 Accomplishments:
 Finished project part 3 the week before
 
-To-Do:
-Soban:
-01.08.01-entrant is warned before joining list that requires geolocation
-03.01.01-admin wants to remove events
-03.02.01-admin wants to remove profiles
-03.07.01-admin wants to remove facilities
+###To-Do:
+*Soban:
+*01.08.01-entrant is warned before joining list that requires geolocation
+*03.01.01-admin wants to remove events
+*03.02.01-admin wants to remove profiles
+*03.07.01-admin wants to remove facilities
 
-Hassan:
-02.05.02-organizer wants to set system to sample number of attendees to register for event
-02.05.03-organizer wants to draw replacement from pooling system when previous selected applicant cancels or rejects
-01.05.01-entrant wants another chance to sign up if selected user declines invitation to sign up
-01.05.02-entrant wants to be able to accept invitation to register for event when chosen
-01.05.03-entrant wants to be able to decline invitation to register for event when chosen
+*Hassan:
+*02.05.02-organizer wants to set system to sample number of attendees to register for event
+*02.05.03-organizer wants to draw replacement from pooling system when previous selected applicant cancels or rejects
+*01.05.01-entrant wants another chance to sign up if selected user declines invitation to sign up
+*01.05.02-entrant wants to be able to accept invitation to register for event when chosen
+*01.05.03-entrant wants to be able to decline invitation to register for event when chosen
 
-Aoun:
-01.06.01-entrant wants to view event details by scanning qr code
-01.06.02-entrant wants to sign up for event by scanning qr code
-01.01.02-entrant wants to be able to remove themselves from waiting list of specific event
-02.02.03-organizer wants to be able to enable/disable geolocation for event
-02.02.02-organizer wants to be able to see map of where entrants from waiting list joined from
+*Aoun:
+*01.06.01-entrant wants to view event details by scanning qr code
+*01.06.02-entrant wants to sign up for event by scanning qr code
+*01.01.02-entrant wants to be able to remove themselves from waiting list of specific event
+*02.02.03-organizer wants to be able to enable/disable geolocation for event
+*02.02.02-organizer wants to be able to see map of where entrants from waiting list joined from
 
-Seif/Abdulrehman
-02.07.02-organizer wants to send notification to selected entrants
-02.07.03-organizer wants to send notification to cancelled entrants
-01.04.01-entrants wants a notification for when they are selected
-01.04.02-entrants wants a notification for when they are not selected
-02.05.01-organizer wants to send a notification to chosen entrants to sign up for event
-02.07.01-organizer wants to send notification to selected entrants
-01.04.03-entrant wants to opt out of receiving notification from organizers and admins
+*Seif/Abdulrehman
+*02.07.02-organizer wants to send notification to selected entrants
+*02.07.03-organizer wants to send notification to cancelled entrants
+*01.04.01-entrants wants a notification for when they are selected
+*01.04.02-entrants wants a notification for when they are not selected
+*02.05.01-organizer wants to send a notification to chosen entrants to sign up for event
+*02.07.01-organizer wants to send notification to selected entrants
+*01.04.03-entrant wants to opt out of receiving notification from organizers and admins
 
-Muaadh
-3.04.01-admin wants to browse events
-3.05.01-admin wants to browse profiles
-3.06.01-admin wants to browse images
-3.03.01-admin wants to remove images
+*Muaadh
+*3.04.01-admin wants to browse events
+*3.05.01-admin wants to browse profiles
+*3.06.01-admin wants to browse images
+*3.03.01-admin wants to remove images
 
-Roadblocks
-N/A
+###Roadblocks
+*N/A
