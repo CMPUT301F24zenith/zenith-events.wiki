@@ -222,7 +222,7 @@ N/A
 * Seif will do admin as well as muaadh
 * Hassan wil finish pooling 
 * Aoun will finish geolocation
-*Abdulrehman will finish notifications
+* Abdulrehman will finish notifications
 
 ### Roadblocks
 * Soban had a problem where he mixed up which file to code
@@ -233,7 +233,7 @@ N/A
 * abdulrehman had some trouble with notifications
 
 
-# Tuesday, November 18th - 5:10 p.m.
+# Tuesday, November 19th - 5:10 p.m.
 ### Attendees
 * Soban
 * Aoun
@@ -245,9 +245,10 @@ N/A
 
 
 ### Accomplishments:
-* Finished project part 3 the week before
+* Nothing major, everyone just did a bit more that they were assigned/didnt do work
 
 ### To-Do:
+* these are the user stories specified for each person
 * Soban:
 * 01.08.01-entrant is warned before joining list that requires geolocation
 * 03.01.01-admin wants to remove events
