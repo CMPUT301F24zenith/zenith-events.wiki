@@ -1,0 +1,1 @@
+![uml for part 4](https://github.com/CMPUT301F24zenith/zenith-events/blob/main/app/doc/images/uml/uml_4/uml_events.png)
